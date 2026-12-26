@@ -1,0 +1,10 @@
+{
+  "name": "the-gamzece",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/dev.mjs"
+  }
+}
